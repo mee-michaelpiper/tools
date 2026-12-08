@@ -2,6 +2,7 @@
 
 Reihenfolge: `./start-sapdata-dev.sh` (Port 5241) → `./start-worker-dev.sh` (5471, Dev-Profil) → `./start-web-dev.sh` (https://localhost:7009).
 Am besten jeweils als Hintergrundprozess starten (nicht über nohup – siehe unten).
+Rechnungsversand & andere ApiService-Seiten (08.12.2026): `./start-apiservice-dev.sh` (https://localhost:7523, **liest Prod-Daten, Knöpfe wirken auf die echte Datendrehscheibe** – nur ansehen, nicht bestätigen) → `./start-web-apiservice-dev.sh` (Portal mit lokalem ApiService). Danach beide wieder stoppen (JobWatchdogService gleicht sonst wie ein drittes Replikat ab).
 
 ## Stolperfallen
 - **sapdata 500 „Unable to load shared library sapnwrfc“**: `DYLD_LIBRARY_PATH` fehlt. macOS (SIP) entfernt DYLD_* bei `nohup`, `/usr/bin/env` usw. → Skript direkt starten, Variablen per `export` im Skript.

@@ -3,6 +3,7 @@
 | Ordner/Datei | Zweck |
 |---|---|
 | `rider/es-run-configs-auf-src.sh` | Rider-Run-/Debug-Konfigurationen von Meesenburg.ES auf `src/` umstellen (18.11.2026). Nur bei geschlossenem Rider, legt eine Sicherung von `workspace.xml` an |
+| `mailbox/postfach_suchen.py` | Nur lesen: Postfach (z. B. eserp_mail@) per Graph durchsuchen – Volltext über alle Ordner inkl. Anhangnamen, optional alle Mails eines Zeitraums gefiltert nach Empfänger. App der ES-Graph-API, Secret `GraphApp-ClientSecret` aus dem Key Vault (07.12.2026, F-7) |
 | `windows-ssh-deploy/README.md` | Anleitung: .NET-Dienste vom Mac per SSH (OpenSSH-MSI, `scp -O`) auf Windows-Server deployen, mit Stolpersteinen (18.11.2026) |
 | `siseshop/seo_html_check.py` | Was ein Crawler ohne JavaScript sieht (Title, Canonical, Robots, H1, JSON-LD, Bilder, Links), Stichprobe der Sitemap auf Status/Canonical/noindex. Nur lesend, Standardbibliothek (18.11.2026, Prüfliste C. Feller) |
 | `siseshop/feedback_liste.py` | Liste „Problemverfolgung“ im Teams-Kanal (Feedback-Knopf) per App-Zugang prüfen: Spalten und interne Namen; Geheimnis aus dem Key Vault (19.11.2026) |
